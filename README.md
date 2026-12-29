@@ -78,7 +78,7 @@ JupyterLab will open in the browser. Choose the **Python (data-wrangling)** kern
 To launch one notebook directly:
 
 ```powershell
-jupyter lab "ch2 - Python Basics\ch2.ipynb"
+jupyter lab "ch02 - Python Basics\ch2.ipynb"
 ```
 
 Run cells in order with **Shift+Enter**. Notebook output and example files are often saved in the notebook's chapter directory.
@@ -103,14 +103,14 @@ The Chapter 14 automation examples may read configuration or send email. Review 
 
 ## Repository layout
 
-- `ch2 - Python Basics/` - Python syntax and fundamentals
-- `ch3 - Data Meant to Be Read by Machines/` - CSV, JSON, and XML
-- `ch4 - Working with Excel Files/` - Excel reading and writing
-- `ch5 - PDFs and Problem Solving in Python/` - PDF extraction
-- `ch6 - Acquiring and Storing Data/` - SQLite storage
-- `ch7 - Data Cleanup/` - data-cleaning exercises
-- `ch8 - Standardizing and Scripting/` - scripts and testing
-- `ch9 - Data Exploration and Analysis/` - filtering, grouping, and joins
+- `ch02 - Python Basics/` - Python syntax and fundamentals
+- `ch03 - Data Meant to Be Read by Machines/` - CSV, JSON, and XML
+- `ch04 - Working with Excel Files/` - Excel reading and writing
+- `ch05 - PDFs and Problem Solving in Python/` - PDF extraction
+- `ch06 - Acquiring and Storing Data/` - SQLite storage
+- `ch07 - Data Cleanup/` - data-cleaning exercises
+- `ch08 - Standardizing and Scripting/` - scripts and testing
+- `ch09 - Data Exploration and Analysis/` - filtering, grouping, and joins
 - `ch10 - Presenting Your Data/` - charts and maps
 - `ch11 - Web Scraping Acquiring and Storing Data from the Web/` - HTML and web requests
 - `ch12 - Advanced Web Scraping Screen Scrapers and Spiders/` - Selenium and Scrapy examples
